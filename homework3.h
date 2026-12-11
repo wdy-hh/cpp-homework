@@ -1,5 +1,32 @@
-#ifndef XYZ_H
-#define XYZ_H
+#ifndef HOMEWORK3_H
+#define HOMEWORK3_H
+
+class Cat
+{
+private:
+    static int numOfCats;
+public:
+    Cat();
+    ~Cat();
+    static int getNumOfCats();
+};
+
+int Cat::numOfCats = 0;
+
+Cat::Cat()
+{
+    numOfCats++;
+}
+
+Cat::~Cat()
+{
+    numOfCats--;
+}
+
+int Cat::getNumOfCats()
+{
+    return numOfCats;
+}
 
 class X;
 
